@@ -1,38 +1,32 @@
-### Technologies used 🛠️
-- HTML 🚀
-- CSS 🚀
-- JavaScript 🚀
-- SASS 🚀
+# Portfolio
 
-How To Use 🔧
-From your command line, first clone the project:
+Personal site of Saiyed Mohd Ahmad, integration specialist working with SAP Integration Suite and SnapLogic.
 
-# Clone this repository
-$ git clone [https://github.com/smxhmxd/Portfolio.git](https://github.com/smxhmxd/Portfolio.git)
+Live at **https://smxhmxd.github.io/Portfolio/**
 
-# Go into the repository
-$ cd Portfolio
+## Structure
 
-# Remove current origin repository
-$ git remote remove origin
+```
+index.html                    the whole site (one page)
+css/site.css                  styles, no build step
+favicon.svg                   tab icon
+assets/img/saiyed-ahmad.webp  portrait
+```
 
-Then you can install the dependencies
+Plain HTML and CSS with no dependencies. Fonts (Geist and Geist Mono) load from Google Fonts.
 
-Using NPM:
+## Run locally
 
-# Install dependencies
-$ npm install
+```sh
+python -m http.server 5190
+```
 
-# Listen to changes in CSS Preprocessor files ( SASS files )
-$ npm run compile:scss
-Once you run npm run compile:scss, then open the index.html inside your favorite browser or using the live server extension.
+Then open http://localhost:5190.
 
+## Deploy
 
-### Deployment 📦
-Once you have done with your setup. You need to put your website online!
+GitHub Pages serves the `main` branch from the repository root. Pushing to `main` publishes the site.
 
-I recommend using Github Pages to achieve this, as it is the EASIEST WAY
+## Previous version
 
-- Upload the code in a Github Repository.
-- Go to Settings -> Pages -> Select /root and hit Save
-- Your Portfolio is now deployed.
+The earlier web-developer portfolio (2023) is kept on the [`archive/v1-2023`](https://github.com/smxhmxd/Portfolio/tree/archive/v1-2023) branch.

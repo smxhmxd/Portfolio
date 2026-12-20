@@ -1,358 +1,432 @@
-
 <!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-    <link rel="shortcut icon" href="./assets/png/ava.png" type="image/x-icon">
-    <link rel="icon" href="./assets/png/ava.png" type="image/x-icon">
-    <title>SMA | smxhmxd | Portfolio</title>
-    <meta name="description" content="Personal Portfolio" />
-
-    <link rel="stylesheet" href="css/style.css" />
+    <title>Saiyed Mohd Ahmad, Integration Specialist</title>
+    <meta
+      name="description"
+      content="Saiyed Mohd Ahmad is an integration specialist at Rojo Consultancy, working on SAP Integration Suite and SnapLogic, with a background in SAP CPI integrations for SAP SuccessFactors."
+    />
+    <link rel="canonical" href="https://smxhmxd.github.io/Portfolio/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Saiyed Mohd Ahmad, Integration Specialist" />
+    <meta
+      property="og:description"
+      content="Integration support on SAP Integration Suite and SnapLogic. Previously SAP CPI integrations across the SuccessFactors employee lifecycle."
+    />
+    <meta property="og:url" content="https://smxhmxd.github.io/Portfolio/" />
+    <meta property="og:image" content="https://smxhmxd.github.io/Portfolio/assets/img/saiyed-ahmad.webp" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600;700;900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap"
       rel="stylesheet"
     />
+    <link rel="stylesheet" href="./css/site.css" />
   </head>
   <body>
-    <header class="header">
-      <div class="header__content">
-        <div class="header__logo-container">
-          <div class="header__logo-img-cont">
-            <img
-              src="./assets/png/img_bg.png"
-              alt="My Image"
-              class="header__logo-img"
-            />
-          </div>
-          <span class="header__logo-sub">Saiyed Mohd Ahmad</span>
-        </div>
-        <div class="header__main">
-          <ul class="header__links">
-            <li class="header__link-wrapper">
-              <a href="./index.html" class="header__link"> Home </a>
-            </li>
-            <li class="header__link-wrapper">
-              <a href="./index.html#about" class="header__link">About </a>
-            </li>
-            <li class="header__link-wrapper">
-              <a href="./index.html#projects" class="header__link">
-                Projects
-              </a>
-            </li>
-            <li class="header__link-wrapper">
-              <a href="./index.html#contact" class="header__link"> Contact </a>
-            </li>
-          </ul>
-          <div class="header__main-ham-menu-cont">
-            <img
-              src="./assets/svg/ham-menu.svg"
-              alt="hamburger menu"
-              class="header__main-ham-menu"
-            />
-            <img
-              src="./assets/svg/ham-menu-close.svg"
-              alt="hamburger menu close"
-              class="header__main-ham-menu-close d-none"
-            />
-          </div>
-        </div>
-      </div>
-      <div class="header__sm-menu">
-        <div class="header__sm-menu-content">
-          <ul class="header__sm-menu-links">
-            <li class="header__sm-menu-link">
-              <a href="./index.html"> Home </a>
-            </li>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-            <li class="header__sm-menu-link">
-              <a href="./index.html#about"> About </a>
-            </li>
-
-            <li class="header__sm-menu-link">
-              <a href="./index.html#projects"> Projects </a>
-            </li>
-
-            <li class="header__sm-menu-link">
-              <a href="./index.html#contact"> Contact </a>
-            </li>
-          </ul>
-        </div>
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="brand" href="./">
+          <span class="brand__mark" aria-hidden="true">SA</span>
+          <span class="brand__name">Saiyed Mohd Ahmad</span>
+        </a>
+        <nav class="site-nav" aria-label="Main">
+          <a href="#now">Rojo</a>
+          <a href="#work">Work</a>
+          <a href="#experience">Experience</a>
+          <a href="#skills">Skills</a>
+        </nav>
+        <a class="button button--small" href="#contact">Contact <span aria-hidden="true">&rarr;</span></a>
       </div>
     </header>
-    <section class="home-hero">
-      <div class="home-hero__content">
-        <h1 class="heading-primary">Hey, My name is Saiyed Mohd Ahmad</h1>
-        <div class="home-hero__info">
-          <p class="text-primary">
-            A Fullstack Web Developer with interest in Problem Solving using Data Structures & Algorithms
+
+    <main id="main">
+      <!-- Hero -->
+      <section class="hero">
+        <div class="container">
+          <div class="hero__grid">
+            <div class="hero__text">
+              <p class="pill">Managed Services, Rojo Consultancy</p>
+              <h1>Integration specialist <span class="tone">for SAP and SnapLogic.</span></h1>
+              <p class="lede">
+                I handle SAP support cases for integrations on SAP Integration Suite and keep a
+                customer's SnapLogic pipelines running. Before Rojo, I built SAP CPI integrations
+                across the SuccessFactors employee lifecycle at Stepping Cloud Consulting.
+              </p>
+              <div class="hero__actions">
+                <a class="button" href="mailto:sma280201@gmail.com">Email me <span aria-hidden="true">&rarr;</span></a>
+                <a class="button button--ghost" href="#work">See my work</a>
+              </div>
+            </div>
+            <figure class="portrait">
+              <img
+                src="./assets/img/saiyed-ahmad.webp"
+                alt="Portrait of Saiyed Mohd Ahmad"
+                width="1322"
+                height="1190"
+              />
+            </figure>
+          </div>
+
+          <dl class="facts">
+            <div class="facts__cell">
+              <dt>Now</dt>
+              <dd>Integration Specialist, Rojo Consultancy</dd>
+            </div>
+            <div class="facts__cell">
+              <dt>Before</dt>
+              <dd>SAP CPI Consultant, Stepping Cloud Consulting</dd>
+            </div>
+            <div class="facts__cell">
+              <dt>Platforms</dt>
+              <dd>SAP Integration Suite, SnapLogic, SAP SuccessFactors</dd>
+            </div>
+            <div class="facts__cell">
+              <dt>Based in</dt>
+              <dd>Pune, India</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <!-- Current role at Rojo -->
+      <section id="now" class="section" aria-labelledby="now-title">
+        <div class="container">
+          <header class="section-head">
+            <p class="eyebrow">Current role</p>
+            <h2 id="now-title">Integration support at Rojo. <span class="tone">SAP and SnapLogic, in production.</span></h2>
+            <p>
+              Since July 2026 I've been in Rojo Consultancy's managed services team. When a customer's
+              production integration fails, the ticket comes to us. I investigate it, fix what sits
+              with us, and work with SAP or the customer when the fix sits on their side.
+            </p>
+          </header>
+
+          <div class="role-grid">
+            <article class="window">
+              <div class="window__bar">
+                <span class="window__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="window__title">SAP Integration Suite &middot; support cases</span>
+              </div>
+              <div class="window__body">
+                <h3>SAP support cases</h3>
+                <p>
+                  Cases that SAP customers raise through SAP's support channel for integration
+                  accelerators on SAP Integration Suite. The customers are large enterprises in
+                  many industries and regions, and priorities run from low to very high.
+                </p>
+                <ul class="arrows">
+                  <li>Triage and investigate each case</li>
+                  <li>Pass cases to SAP or back to the customer when the fix sits with them</li>
+                  <li>Track recurring issues as problem records, such as TLS handshake failures on IBM MQ connections after SAP disabled older TLS_RSA cipher suites</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="window">
+              <div class="window__bar">
+                <span class="window__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="window__title">SnapLogic &middot; pipeline monitoring</span>
+              </div>
+              <div class="window__body">
+                <h3>SnapLogic pipelines</h3>
+                <p>
+                  Day-to-day monitoring of a customer's SnapLogic integrations between their CRM
+                  and ERP, which carry customer, vendor and project master data along with invoices,
+                  cash sales and refunds.
+                </p>
+                <ul class="arrows">
+                  <li>Resolve pipeline execution errors</li>
+                  <li>Follow up on alerts for pipelines that run too long</li>
+                  <li>Handle Snaplex version status alerts</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <p class="fine-print">
+            Customer work at Rojo is confidential, so customers and ticket details are not named here.
           </p>
         </div>
-        <div class="home-hero__cta">
-          <a href="./#projects" class="btn btn--bg">Projects</a>
-        </div>
-      </div>
-      <div class="home-hero__socials">
-        <div class="home-hero__social">
-          <a href="https://www.linkedin.com/in/saiyed-mohd-ahmad-93b583203/" class="home-hero__social-icon-link">
-            <img
-              src="./assets/png/link.svg"
-              alt="icon"
-              class="home-hero__social-icon"
-            />
-          </a>
-        </div>
-        <div class="home-hero__social">
-          <a href="https://github.com/smxhmxd" class="home-hero__social-icon-link">
-            <img
-              src="./assets/png/github.svg"
-              alt="icon"
-              class="home-hero__social-icon"
-            />
-          </a>
-        </div>
-        <div class="home-hero__social">
-          <a href="https://x.com" class="home-hero__social-icon-link">
-            <img
-              src="./assets/png/twitter.svg"
-              alt="icon"
-              class="home-hero__social-icon"
-            />
-          </a>
-        </div>
-        <div class="home-hero__social">
-          <a href="https://leetcode.com/sma280201/" class="home-hero__social-icon-link">
-            <img
-              src="./assets/png/lc.png"
-              alt="icon"
-              class="home-hero__social-icon"
-            />
-          </a>
-        </div>
-        <div class="home-hero__social">
-          <a href="https://youtube.com/@smxhmxd" class="home-hero__social-icon-link">
-            <img
-              src="./assets/png/yt.svg"
-              alt="icon"
-              class="home-hero__social-icon"
-            />
-          </a>
-        </div>
-      </div>
-      <div class="home-hero__mouse-scroll-cont">
-        <div class="mouse"></div>
-      </div>
-    </section>
-    <section id="about" class="about sec-pad">
-      <div class="main-container">
-        <h2 class="heading heading-sec heading-sec__mb-med">
-          <span class="heading-sec__main">About Me</span>
-          <span class="heading-sec__sub">
-            Here you will find more information about me, what I do, and my current skills mostly in terms of programming and technology
-          </span>
-        </h2>
-        <div class="about__content">
-          <div class="about__content-main">
-            <h3 class="about__content-title">Get to know me!</h3>
-            <div class="about__content-details">
-              <p class="about__content-details-para">
-                Hey! It's
-                <strong>Saiyed Mohd Ahmad</strong>
-                I'm a Fullstack Web Developer. Check out some of my work in the Projects section.
-I also like solving problems using Data Structures & Algorithms. Feel free to Connect or Follow me on my Linkedin.
-              </p>
-              <p class="about__content-details-para">
-                I'm open to Job opportunities where I can contribute, learn and grow. If you have a good opportunity that matches my skills and experience then don't hesitate to <strong>contact</strong> me.
-              </p>
-            </div>
-            <a href="./#contact" class="btn btn--med btn--theme dynamicBgClr"
-              >Contact</a
-            >
-          </div>
-          <div class="about__content-skills">
-            <h3 class="about__content-title">My Skills</h3>
-            <div class="skills">
-              <div class="skills__skill">HTML</div>
-              <div class="skills__skill">CSS</div>
-              <div class="skills__skill">JavaScript</div>
-              <div class="skills__skill">C/C++</div>
-              <div class="skills__skill">PHP</div>
-              <div class="skills__skill">MySQL</div>
-              <div class="skills__skill">GIT</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section id="projects" class="projects sec-pad">
-      <div class="main-container">
-        <h2 class="heading heading-sec heading-sec__mb-bg">
-          <span class="heading-sec__main">Projects</span>
-          <span class="heading-sec__sub">
-            Here you will find some of my personal projects that I created with each project containing its own case study
-          </span>
-        </h2>
+      </section>
 
-        <div class="projects__content">
-          <div class="projects__row">
-            <div class="projects__row-img-cont">
-              <img
-                src="./assets/jpeg/bgimg.png"
-                alt="Software Screenshot"
-                class="projects__row-img"
-                loading="lazy"
-              />
-            </div>
-            <div class="projects__row-content">
-              <h3 class="projects__row-content-title">UDMS</h3>
-              <p class="projects__row-content-desc">
-                This project was made to manage and organize the publications and research paper published by the students and faculty of the institution.
-                It also takes a graphical approach on the presentation of data which makes it easy to summarize the data.
+      <!-- Selected work -->
+      <section id="work" class="section section--band" aria-labelledby="work-title">
+        <div class="container">
+          <header class="section-head">
+            <p class="eyebrow">Selected work, Stepping Cloud Consulting</p>
+            <h2 id="work-title">SuccessFactors integrations <span class="tone">built on SAP CPI.</span></h2>
+            <p>
+              Between 2024 and 2026 I delivered 3 Employee Central implementations and worked on 5+
+              support projects. These are the ones I'm proudest of.
+            </p>
+          </header>
+
+          <article class="case">
+            <div class="case__text">
+              <p class="eyebrow">Offboarding &middot; Tata Consulting Engineers</p>
+              <h3>End-to-end offboarding for 9,000+ employees</h3>
+              <p>
+                The client wanted resignations and clearances handled in SuccessFactors for its
+                whole workforce, with rules that differ by employment type. I ran the requirement
+                sessions with HR, payroll and legal stakeholders, walked HR business partners
+                through the design, and built the integrations behind it.
               </p>
-              <a
-                href="./project-1.html"
-                class="btn btn--med btn--theme dynamicBgClr"
-                >Case Study</a
-              >
+              <ul class="arrows">
+                <li>Clearance triggers per employment type</li>
+                <li>Auto-approval based on request age</li>
+                <li>Clean-up when a resignation is withdrawn</li>
+              </ul>
             </div>
-          </div>
-          <div class="projects__row">
-            <div class="projects__row-img-cont">
-              <img
-                src="./assets/jpeg/bgimg2.png"
-                alt="Software Screenshot"
-                class="projects__row-img"
-                loading="lazy"
-              />
+            <div class="window">
+              <div class="window__bar">
+                <span class="window__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="window__title">Offboarding &middot; process</span>
+              </div>
+              <ol class="steps window__body" aria-label="How the offboarding process runs">
+                <li>
+                  <span class="steps__title">Resignation submitted</span>
+                  <span class="steps__detail">The employee raises a resignation in SuccessFactors.</span>
+                </li>
+                <li>
+                  <span class="steps__title">Clearances triggered</span>
+                  <span class="steps__detail">Requests are created according to employment type: employee, trainee, gig and others.</span>
+                </li>
+                <li>
+                  <span class="steps__title">Auto-approval by age</span>
+                  <span class="steps__detail">Resignation and clearance requests that stay open too long are approved automatically.</span>
+                </li>
+                <li>
+                  <span class="steps__title">Withdrawal clean-up</span>
+                  <span class="steps__detail">A withdrawn resignation removes its resignation and clearance records.</span>
+                </li>
+              </ol>
             </div>
-            <div class="projects__row-content">
-              <h3 class="projects__row-content-title">Graphical User Authentication</h3>
-              <p class="projects__row-content-desc">
-                This project provides the user with a two step Authentication approach first being the regular text password and the second is a graphical password which is a combination of five images that make the authentication process more secure.
+          </article>
+
+          <article class="case case--flip">
+            <div class="case__text">
+              <p class="eyebrow">Probation &middot; Sterlite Electric</p>
+              <h3>Event-driven probation process</h3>
+              <p>
+                A probation process on SAP CPI that starts each evaluation from the employee's dates,
+                records the manager's decision in Employee Central, and hands terminations over to
+                offboarding so both modules stay consistent.
               </p>
-              <a
-                href="./project-2.html"
-                class="btn btn--med btn--theme dynamicBgClr"
-                >Case Study</a
-              >
+              <ul class="arrows">
+                <li>Email notifications at every stage</li>
+                <li>Weekly reminders while an evaluation is open</li>
+                <li>Extensions scheduled for re-evaluation</li>
+              </ul>
             </div>
-          </div>
-          <div class="projects__row">
-            <div class="projects__row-img-cont">
-              <img
-                src="./assets/jpeg/bgimg3.png"
-                alt="Software Screenshot"
-                class="projects__row-img"
-                loading="lazy"
-              />
+            <div class="window">
+              <div class="window__bar">
+                <span class="window__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="window__title">Probation &middot; process</span>
+              </div>
+              <ol class="steps window__body" aria-label="How the probation process runs">
+                <li>
+                  <span class="steps__title">Form launched</span>
+                  <span class="steps__detail">The probation end date, derived from the date of joining, triggers the evaluation form.</span>
+                </li>
+                <li>
+                  <span class="steps__title">Manager decides</span>
+                  <span class="steps__detail">Confirm, extend or terminate.</span>
+                </li>
+                <li>
+                  <span class="steps__title">Job Information updated</span>
+                  <span class="steps__detail">CPI upserts the matching confirmation, extension or termination event.</span>
+                </li>
+                <li>
+                  <span class="steps__title">Follow-up</span>
+                  <span class="steps__detail">Extensions schedule a re-evaluation. Terminations start offboarding.</span>
+                </li>
+              </ol>
             </div>
-            <div class="projects__row-content">
-              <h3 class="projects__row-content-title">Social Media Network</h3>
-              <p class="projects__row-content-desc">
-               This is the project that I am currently working on and will be available as soon as it is made.
-              </p>
-              <a
-                href="#"
-                class="btn btn--med btn--theme dynamicBgClr"
-                >Case Study</a
-              >
+          </article>
+
+          <div class="window window--table">
+            <div class="window__bar">
+              <span class="window__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="window__title">Other integrations I built</span>
             </div>
+            <table class="interfaces">
+              <thead>
+                <tr>
+                  <th scope="col">Integration</th>
+                  <th scope="col">Systems</th>
+                  <th scope="col">What it does</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Job board</th>
+                  <td>SuccessFactors Recruiting <span class="dir" aria-label="to and from">&harr;</span> Naukri.com</td>
+                  <td>Posts jobs automatically and syncs candidates and applications back.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Background verification</th>
+                  <td>SuccessFactors Onboarding <span class="dir" aria-label="to and from">&harr;</span> Authbridge, Hello Verify, IDFY</td>
+                  <td>Runs background checks automatically as part of onboarding.</td>
+                </tr>
+                <tr>
+                  <th scope="row">E-signature</th>
+                  <td>SuccessFactors Onboarding <span class="dir" aria-label="to and from">&harr;</span> Leegality</td>
+                  <td>Sends onboarding documents for e-signature.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Time and attendance</th>
+                  <td>SAP HANA <span class="dir" aria-label="to">&rarr;</span> Employee Central Time</td>
+                  <td>Extracts attendance through the JDBC adapter, transforms it and posts time records to employee timesheets.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Document offload</th>
+                  <td>SuccessFactors <span class="dir" aria-label="to">&rarr;</span> DMS</td>
+                  <td>Moves employee documents out of SuccessFactors and cleans up inactive employee records.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Cost center replication</th>
+                  <td>SAP ERP <span class="dir" aria-label="to">&rarr;</span> SuccessFactors</td>
+                  <td>Keeps cost centers in SuccessFactors in line with ERP.</td>
+                </tr>
+              </tbody>
+            </table>
           </div>
         </div>
-      </div>
-    </section>
-    <section id="contact" class="contact sec-pad dynamicBg">
-      <div class="main-container">
-        <h2 class="heading heading-sec heading-sec__mb-med">
-          <span class="heading-sec__main heading-sec__main--lt">Contact</span>
-          <span class="heading-sec__sub heading-sec__sub--lt">
-            Feel free to Contact me by clicking the button below and I will get back to you as soon as possible
-          </span>
-        </h2>
-        <div class="btn btn--theme contact__btn">
-          <a href="https://mail.google.com/mail/?view=cm&fs=1&to=sma280201@gmail.com&su=QUERY&body=Hello Ahmad!!!"
-          target="_blank"
-          rel="noopener noreferrer" >
-          SEND EMAIL
-       </a></div>
+      </section>
 
+      <!-- Experience -->
+      <section id="experience" class="section" aria-labelledby="experience-title">
+        <div class="container">
+          <header class="section-head">
+            <p class="eyebrow">Experience</p>
+            <h2 id="experience-title">Where I've worked.</h2>
+          </header>
+
+          <ol class="timeline">
+            <li class="timeline__item">
+              <p class="timeline__when">Jul 2026 &ndash; present</p>
+              <div>
+                <h3>Integration Specialist, Managed Services</h3>
+                <p class="timeline__org">Rojo Consultancy</p>
+                <ul class="arrows">
+                  <li>Handle SAP support cases for integration accelerators on SAP Integration Suite, working with SAP and customers to resolution.</li>
+                  <li>Monitor a customer's SnapLogic pipelines and resolve execution errors and alerts.</li>
+                </ul>
+              </div>
+            </li>
+            <li class="timeline__item">
+              <p class="timeline__when">Jul 2024 &ndash; 2026</p>
+              <div>
+                <h3>SAP CPI Consultant</h3>
+                <p class="timeline__org">Stepping Cloud Consulting Pvt. Ltd, Delhi</p>
+                <ul class="arrows">
+                  <li>Delivered 3 Employee Central implementations and worked on 5+ support projects.</li>
+                  <li>Built integrations for SuccessFactors Recruiting, Onboarding, Employee Central Core and Time, and Offboarding, plus third-party systems.</li>
+                  <li>Gathered requirements with HR, payroll and legal teams and led solution walkthroughs.</li>
+                </ul>
+              </div>
+            </li>
+            <li class="timeline__item">
+              <p class="timeline__when">2017 &ndash; 2024</p>
+              <div>
+                <h3>Education</h3>
+                <p>B.Tech in Computer Engineering, 2020 &ndash; 2024<br />Diploma in Computer Engineering, 2017 &ndash; 2020</p>
+                <p class="muted">
+                  During my studies I built web apps in PHP and MySQL, including a publication tracker
+                  for research papers and a login with a graphical second password. They are in the
+                  <a href="https://github.com/smxhmxd/Portfolio/tree/archive/v1-2023">previous version of this site</a>.
+                </p>
+              </div>
+            </li>
+          </ol>
         </div>
-    </section>
-    <footer class="main-footer">
-      <div class="main-container">
-        <div class="main-footer__upper">
-          <div class="main-footer__row-1">
-            <h1 class="heading heading-sm text-lt">Saiyed Mohd Ahmad</h1>
-            </div>
-          <div class="main-footer__row-1">
-            <h2 class="heading heading-sm main-footer__heading-sm">
-              <span>Social</span>
-            </h2>
-            <div class="main-footer__social-cont">
-              <a target="_blank" rel="noreferrer" href="https://www.linkedin.com/in/saiyed-mohd-ahmad-93b583203/">
-                <img
-                  class="main-footer__icon"
-                  src="./assets/png/linkedin-ico.png"
-                  alt="icon"
-                />
-              </a>
-              <a target="_blank" rel="noreferrer" href="https://github.com/smxhmxd">
-                <img
-                  class="main-footer__icon"
-                  src="./assets/png/github-ico.png"
-                  alt="icon"
-                />
-              </a>
-              <a target="_blank" rel="noreferrer" href="https://leetcode.com/sma280201">
-                <img
-                  class="main-footer__icon"
-                  src="./assets/png/lcb.png"
-                  alt="icon"
-                />
-              </a>
-              <a target="_blank" rel="noreferrer" href="https://youtube.com/@smxhmxd">
-                <img
-                  class="main-footer__icon"
-                  src="./assets/png/yt-ico.png"
-                  alt="icon"
-                />
-              </a>
-            </div>
-          </div>
+      </section>
 
-            <div class= "main-footer">
-            <ul>
-              <li>
-                <a href="./index.html" class="footer__link" color: white;> Home </a>
-              </li>
-              <li>
-                <a href="./index.html#about" class="footer__link">About </a>
-              </li>
+      <!-- Skills -->
+      <section id="skills" class="section section--band" aria-labelledby="skills-title">
+        <div class="container">
+          <header class="section-head">
+            <p class="eyebrow">Skills</p>
+            <h2 id="skills-title">What I work with.</h2>
+          </header>
+          <dl class="skills">
+            <div class="skills__group">
+              <dt>Integration platforms</dt>
+              <dd>SAP Integration Suite (Cloud Integration / CPI), SnapLogic (pipelines, Snaplex), SuccessFactors Integration Center</dd>
             </div>
-            <div class= "main-footer">
-              <ul>
-              <li>
-                <a href="./index.html#projects" class="footer__link">
-                  Projects
-                </a>
-              </li>
-              <li>
-                <a href="./index.html#contact" class="footer__link"> Contact </a>
-              </li>
+            <div class="skills__group">
+              <dt>SAP SuccessFactors</dt>
+              <dd>Employee Central (Core and Time), Recruiting, Onboarding, Offboarding</dd>
+            </div>
+            <div class="skills__group">
+              <dt>Building integrations</dt>
+              <dd>Integration flow design, message mapping and transformation, Groovy scripting, JSON and XML, error handling</dd>
+            </div>
+            <div class="skills__group">
+              <dt>APIs, data and security</dt>
+              <dd>OData, REST, JDBC, SAP HANA, OAuth 2.0, SAML, TLS</dd>
+            </div>
+            <div class="skills__group">
+              <dt>Running integrations</dt>
+              <dd>Monitoring and alerting, incident and problem management, SAP support cases, Jira</dd>
+            </div>
+            <div class="skills__group">
+              <dt>Working with clients</dt>
+              <dd>Requirement workshops, solution walkthroughs, working with HR, payroll and legal teams</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="section contact" aria-labelledby="contact-title">
+        <div class="container contact__inner">
+          <h2 id="contact-title">Get in touch. <span class="tone">Email works best.</span></h2>
+          <p>Questions about SAP integration, SnapLogic or my work are welcome.</p>
+          <div class="contact__actions">
+            <a class="button" href="mailto:sma280201@gmail.com">Email me <span aria-hidden="true">&rarr;</span></a>
+            <a class="contact__address" href="mailto:sma280201@gmail.com">sma280201@gmail.com</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="site-footer__top">
+          <div class="site-footer__brand">
+            <a class="brand" href="./">
+              <span class="brand__mark" aria-hidden="true">SA</span>
+              <span class="brand__name">Saiyed Mohd Ahmad</span>
+            </a>
+            <p>Integration specialist for SAP and SnapLogic.</p>
+          </div>
+          <div>
+            <p class="eyebrow">Elsewhere</p>
+            <ul class="site-footer__links">
+              <li><a href="https://www.linkedin.com/in/saiyed-mohd-ahmad-93b583203/">LinkedIn</a></li>
+              <li><a href="https://github.com/smxhmxd">GitHub</a></li>
             </ul>
           </div>
+          <div>
+            <p class="eyebrow">Contact</p>
+            <ul class="site-footer__links">
+              <li><a href="mailto:sma280201@gmail.com">sma280201@gmail.com</a></li>
+            </ul>
           </div>
         </div>
-
-        <!-- If you give me some credit or shoutout here by linking to my website, then it will be a big thing for me and will help me a lot :) -->
+        <div class="site-footer__bottom">
+          <p>&copy; 2026 Saiyed Mohd Ahmad</p>
+          <p><a href="https://github.com/smxhmxd/Portfolio">Source on GitHub</a></p>
+        </div>
       </div>
     </footer>
-
-    <script src="./index.js"></script>
   </body>
 </html>
