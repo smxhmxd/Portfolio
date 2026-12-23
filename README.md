@@ -13,7 +13,7 @@ favicon.svg                   tab icon
 assets/img/saiyed-ahmad.webp  portrait
 ```
 
-Plain HTML and CSS with no dependencies. Fonts (Geist and Geist Mono) load from Google Fonts.
+Plain HTML and CSS with no dependencies. The font (Plein) loads from Fontshare.
 
 ## Run locally
 
@@ -27,6 +27,7 @@ Then open http://localhost:5190.
 
 GitHub Pages serves the `main` branch from the repository root. Pushing to `main` publishes the site.
 
-## Previous version
+## Previous versions
 
-The earlier web-developer portfolio (2023) is kept on the [`archive/v1-2023`](https://github.com/smxhmxd/Portfolio/tree/archive/v1-2023) branch.
+- [`archive/v1-2026`](https://github.com/smxhmxd/Portfolio/tree/archive/v1-2026): the first integration-specialist version, December 2026
+- [`archive/v1-2023`](https://github.com/smxhmxd/Portfolio/tree/archive/v1-2023): the earlier web-developer portfolio
